@@ -1,57 +1,235 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronDown, ChevronUp } from "lucide-react";
 
-const projects = [
-  ["Campus Duty", "Web Development", "/assets/project-1.webp", "https://campusduty.vercel.app/", "Student productivity web app (TypeScript)"],
-  ["LetterShare", "Web Development", "/assets/project-2.webp", "https://shareletter.vercel.app/", "Full-stack Next.js social platform (Firebase)"],
-  ["DocFlow", "Mobile App", "/assets/project-3.webp", "https://github.com/SudiptoKumar/DocFlow", "Native Android Markdown editor (Kotlin)"],
-  ["StudyMart BD", "Web Development", "/assets/project-4.webp", "https://studymartbd.vercel.app/", "Single-owner digital product e-shop (Next.js)"],
-  ["Newsroom Automation", "Automation", "/assets/project-5.webp", "https://t.me/NewsroomHQ", "14-bot Python news network (GitHub Actions)"],
-  ["WORKSHOP Automation", "Automation", "/assets/project-6.webp", "https://github.com/SudiptoKumar/WORKSHOP-", "Workshop management system (Apps Script)"],
-  ["Class Announcement", "Web Development", "/assets/project-7.webp", "https://finanacecr.netlify.app", "Class announcement web app"],
-  ["Study Campus OS", "Digital Product", "/assets/project-8.webp", null, "AI-assisted study workflow that turns raw academic material into exam-ready notes and practice content"],
-] as const;
+type Project = {
+  title: string;
+  category: string;
+  status: string;
+  role: string;
+  period: string;
+  description: string;
+  chips: string[];
+  image: string;
+  imageAlt: string;
+  contain?: boolean;
+  href: string;
+};
 
-export const ProjectsSection = () => (
-  <section id="projects" className="scroll-mt-32 w-full max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
-    <motion.div initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.1 }} transition={{ duration: 0.8 }} className="mb-12 md:mb-16">
-      <p className="text-xs uppercase tracking-[0.25em] text-primary font-bold mb-3">Portfolio</p>
-      <h2 className="text-[clamp(2.05rem,8.5vw,3rem)] md:text-5xl font-bold tracking-tight mb-4 text-center md:text-left leading-[1.05]">Selected <span className="text-gradient-primary">Projects</span></h2>
-      <p className="text-muted-foreground text-center md:text-left max-w-2xl text-lg">A practical mix of Sudipto Kumar's business-focused ideas, web projects, digital products, and Telegram automation systems.</p>
-    </motion.div>
+const projects: Project[] = [
+  {
+    title: "AmarTool",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "2026 – Present",
+    description:
+      "Free everyday toolkit that runs entirely in the browser — files are processed on the device, never uploaded.",
+    chips: ["1,067 tools", "22 languages", "Bangla included"],
+    image: "/assets/projects/amartool.png",
+    imageAlt: "AmarTool logo",
+    href: "https://amartool.vercel.app",
+  },
+  {
+    title: "read.me",
+    category: "Android App",
+    status: "Released v1.0.3",
+    role: "Creator",
+    period: "Dec 2026",
+    description:
+      "Markdown reader for Android. Signed release build, and no internet permission — documents stay on the phone.",
+    chips: ["Android", "No internet permission", "Open source"],
+    image: "/assets/projects/read-me.png",
+    imageAlt: "read.me logo",
+    href: "https://github.com/SudiptoKumar/read.me",
+  },
+  {
+    title: "Function Keyboard",
+    category: "Android App",
+    status: "Released",
+    role: "Creator",
+    period: "2026 – Present",
+    description:
+      "Privacy keyboard with a full function row — Esc, Tab, Ctrl, Alt, F1–F12 — plus macros and voice typing.",
+    chips: ["No ads", "No internet permission", "Macros"],
+    image: "/assets/projects/function-keyboard.png",
+    imageAlt: "Function Keyboard icon",
+    href: "https://github.com/SudiptoKumar/function-keyboard",
+  },
+  {
+    title: "Newsroom Automation",
+    category: "Automation",
+    status: "Live",
+    role: "Builder · Telegram News Network",
+    period: "2025 – Present",
+    description:
+      "Automated Telegram news network with ranking, duplicate protection, image fallbacks and scheduled publishing.",
+    chips: ["10 topic channels + hub", "Python", "GitHub Actions"],
+    image: "/assets/projects/newsroom.png",
+    imageAlt: "Newsroom logo",
+    contain: true,
+    href: "https://t.me/NewsroomHQ",
+  },
+  {
+    title: "WORKSHOP Automation",
+    category: "Automation",
+    status: "Live",
+    role: "Builder · Finance Club PSTU",
+    period: "2026 – Present",
+    description:
+      "Workshop management system running registration, joining, certificates and email for Finance Club PSTU events.",
+    chips: ["Google Apps Script", "Google Sheets", "Certificates"],
+    image: "/assets/projects/finance-club.jpg",
+    imageAlt: "Finance Club PSTU logo",
+    contain: true,
+    href: "https://github.com/SudiptoKumar/WORKSHOP-",
+  },
+  {
+    title: "Campus Duty",
+    category: "Web App",
+    status: "Live",
+    role: "Builder",
+    period: "2025",
+    description: "Student productivity web app built with TypeScript.",
+    chips: ["TypeScript"],
+    image: "/assets/project-1.webp",
+    imageAlt: "Campus Duty preview",
+    href: "https://campusduty.vercel.app/",
+  },
+  {
+    title: "LetterShare",
+    category: "Web Platform",
+    status: "Live",
+    role: "Builder",
+    period: "2025",
+    description: "Full-stack Next.js social platform backed by Firebase.",
+    chips: ["Next.js", "Firebase"],
+    image: "/assets/project-2.webp",
+    imageAlt: "LetterShare preview",
+    href: "https://shareletter.vercel.app/",
+  },
+  {
+    title: "StudyMart BD",
+    category: "E-commerce",
+    status: "Live",
+    role: "Builder",
+    period: "2025 – Present",
+    description: "Single-owner digital product e-shop built with Next.js.",
+    chips: ["Next.js", "PostgreSQL"],
+    image: "/assets/project-4.webp",
+    imageAlt: "StudyMart BD preview",
+    href: "https://studymartbd.vercel.app/",
+  },
+];
 
-    <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
-      {projects.map(([title, category, image, href, description], i) => {
-        const linkProps = href ? { href, target: "_blank" as const, rel: "noopener noreferrer" as const } : {};
-        return (
-          <motion.a
-            key={title}
-            {...linkProps}
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: i * 0.05, duration: 0.55 }}
-            viewport={{ once: true, amount: 0.08 }}
-            className={`group glass-panel overflow-hidden rounded-3xl border border-foreground/10 shadow-xl transition-colors duration-500 ${href ? "hover:border-primary/30" : "cursor-default"}`}
-          >
-            <div className="relative aspect-[16/10] overflow-hidden bg-neutral-950">
-              <img src={image} alt={`${title} project preview by Sudipto Kumar`} width={1920} height={1200} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent pointer-events-none" />
-              <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
-                <span className="text-[11px] uppercase tracking-widest text-white/85 bg-black/25 backdrop-blur rounded-full px-3 py-1 border border-white/10">{category}</span>
-                {href && (
-                  <span className="w-10 h-10 rounded-full bg-white/15 backdrop-blur border border-white/20 flex items-center justify-center group-hover:bg-white group-hover:border-white transition-colors duration-300">
-                    <ArrowUpRight size={18} className="text-white group-hover:text-slate-900 transition-colors duration-300" />
-                  </span>
-                )}
-              </div>
-            </div>
-            <div className="p-5">
-              <h3 className="font-bold text-lg text-foreground">{title}</h3>
-              <p className="text-sm text-muted-foreground mt-1">{description}</p>
-            </div>
-          </motion.a>
-        );
-      })}
-    </div>
-  </section>
-);
+const VISIBLE_COUNT = 5;
+
+export const ProjectsSection = () => {
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? projects : projects.slice(0, VISIBLE_COUNT);
+
+  return (
+    <section id="projects" className="scroll-mt-32 w-full max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <motion.div
+        initial={{ opacity: 0, y: 50 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.1 }}
+        transition={{ duration: 0.8 }}
+        className="mb-12 md:mb-16"
+      >
+        <p className="text-xs uppercase tracking-[0.25em] text-[#8b5cf6] font-bold mb-3">Portfolio</p>
+        <h2 className="text-[clamp(2.05rem,8.5vw,3rem)] md:text-5xl font-bold tracking-tight mb-4 text-center md:text-left leading-[1.05]">
+          Selected <span className="text-gradient-primary">Projects</span>
+        </h2>
+        <p className="text-muted-foreground text-center md:text-left max-w-2xl text-lg">
+          Products and systems I have built and shipped — newest first. Every project opens its live product.
+        </p>
+      </motion.div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.05 }}
+        transition={{ duration: 0.7 }}
+        className="glass-panel relative rounded-3xl border border-foreground/10 shadow-xl px-4 sm:px-6 py-2"
+      >
+        {/* Timeline line, centred under the logo tiles */}
+        <span
+          aria-hidden="true"
+          className="absolute top-12 bottom-12 left-[calc(1rem+1.5rem)] sm:left-[calc(1.5rem+1.75rem)] w-0.5 -translate-x-1/2 rounded-full bg-gradient-to-b from-[#8b5cf6] to-[#8b5cf6]/10"
+        />
+        <ol className="relative">
+          {visible.map((project, i) => (
+            <motion.li
+              key={project.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ delay: Math.min(i, VISIBLE_COUNT) * 0.05, duration: 0.5 }}
+              className={i > 0 ? "border-t border-foreground/10" : ""}
+            >
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group -mx-2 flex gap-4 rounded-2xl px-2 py-5 transition-colors duration-300 hover:bg-foreground/[0.035] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8b5cf6] sm:gap-5 sm:py-6"
+              >
+                <img
+                  src={project.image}
+                  alt={project.imageAlt}
+                  width={112}
+                  height={112}
+                  loading="lazy"
+                  decoding="async"
+                  className={`relative z-10 h-12 w-12 shrink-0 rounded-2xl border border-foreground/10 bg-white shadow-[0_4px_16px_rgba(0,0,0,0.12)] sm:h-14 sm:w-14 ${
+                    project.contain ? "object-contain p-1.5" : "object-cover"
+                  }`}
+                />
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                    <h3 className="text-[1.0625rem] font-bold tracking-tight text-foreground">{project.title}</h3>
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">
+                      <span className="h-2 w-2 rounded-full bg-green-500 shadow-[0_0_0_3px_rgba(34,197,94,0.18)]" />
+                      {project.status}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.14em] text-[#8b5cf6]">
+                    {project.category}
+                  </p>
+                  <p className="mt-1 text-sm text-foreground">{project.role}</p>
+                  <p className="text-[13px] text-muted-foreground">{project.period}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{project.description}</p>
+                  <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={`${project.title} highlights`}>
+                    {project.chips.map((chip) => (
+                      <li
+                        key={chip}
+                        className="rounded-full border border-[#8b5cf6]/30 bg-[#8b5cf6]/10 px-2.5 py-0.5 text-xs font-semibold text-[#8b5cf6]"
+                      >
+                        {chip}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#8b5cf6]/25 bg-[#8b5cf6]/10 text-[#8b5cf6] transition-colors duration-300 group-hover:bg-[#8b5cf6] group-hover:text-white">
+                  <ArrowUpRight size={16} />
+                </span>
+              </a>
+            </motion.li>
+          ))}
+        </ol>
+      </motion.div>
+
+      <div className="mt-8 text-center">
+        <button
+          type="button"
+          onClick={() => setExpanded((value) => !value)}
+          aria-expanded={expanded}
+          className="glass-panel inline-flex h-12 items-center gap-2 rounded-full border border-foreground/10 px-7 font-semibold text-foreground transition-all hover:-translate-y-1 hover:bg-foreground/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8b5cf6]"
+        >
+          {expanded ? "Show less" : "Show all projects"}
+          {expanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+        </button>
+      </div>
+    </section>
+  );
+};
