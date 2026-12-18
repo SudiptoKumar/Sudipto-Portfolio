@@ -18,6 +18,32 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "DummyContact",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Generate synthetic test contacts from real postal-area data, locally in the browser — with one-tap copy for every field.",
+    chips: ["Synthetic contacts", "Runs in browser", "One-tap copy"],
+    image: "/assets/projects/dummycontact.png",
+    imageAlt: "DummyContact logo",
+    href: "https://dummycontact.vercel.app",
+  },
+  {
+    title: "EmailLift",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Extract email addresses from any text, remove duplicates and filter by provider — 100% in the browser, nothing uploaded.",
+    chips: ["Email extractor", "8 provider filters", "No upload"],
+    image: "/assets/projects/emaillift.png",
+    imageAlt: "EmailLift logo",
+    href: "https://emaillift.vercel.app",
+  },
+  {
     title: "AmarTool",
     category: "Web Product",
     status: "Live",
@@ -122,7 +148,7 @@ const projects: Project[] = [
   },
 ];
 
-const VISIBLE_COUNT = 5;
+const VISIBLE_COUNT = 7;
 
 export const ProjectsSection = () => {
   const [expanded, setExpanded] = useState(false);
