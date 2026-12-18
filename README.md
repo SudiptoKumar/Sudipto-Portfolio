@@ -26,18 +26,9 @@ clean, fast, animated site.
 
 ## Screenshots
 
-<div align="center">
-
-<div align="center">
-<img src=".github/assets/screenshot-desktop.png" alt="Sudipto Kumar portfolio home on desktop with profile card and QR code" width="640" />
-</div>
-
-<div align="center">
-<img src=".github/assets/screenshot-phone.png" alt="Sudipto Kumar portfolio home on a phone" width="220" />
-</div>
-
-
-</div>
+| ith profile card and QR code | ar portfolio home on a phone |
+| :---: | :---: |
+| <img src=".github/assets/screenshot-desktop.png" alt="Sudipto Kumar portfolio home on desktop with profile card and QR code" width="640" /> | <img src=".github/assets/screenshot-phone.png" alt="Sudipto Kumar portfolio home on a phone" width="220" /> |
 
 ## Features
 
