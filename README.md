@@ -28,26 +28,30 @@ clean, fast, animated site.
 
 <div align="center">
 
-| Desktop | Phone |
-| :---: | :---: |
-| <img src=".github/assets/screenshot-desktop.png" alt="Sudipto Kumar portfolio home on desktop with profile card and QR code" width="640" /> | <img src=".github/assets/screenshot-phone.png" alt="Sudipto Kumar portfolio home on a phone" width="220" /> |
+<div align="center">
+<img src=".github/assets/screenshot-desktop.png" alt="Sudipto Kumar portfolio home on desktop with profile card and QR code" width="640" />
+</div>
+
+<div align="center">
+<img src=".github/assets/screenshot-phone.png" alt="Sudipto Kumar portfolio home on a phone" width="220" />
+</div>
+
 
 </div>
 
 ## Features
 
-| Area | What you get |
-| --- | --- |
-| **Hero** | Animated name, profile ID card with QR code, open-to-opportunities status |
-| **About** | Finance and Banking background, interests and what he builds |
-| **Education** | PSTU BBA journey and academic focus |
-| **Career** | Finance Club PSTU leadership and experience timeline |
-| **Selected Projects** | LinkedIn-style project timeline with live links and screenshots |
-| **Toolkit** | Scrolling marquee of technology marks |
-| **Resume** | One-tap PDF resume download |
-| **Contact** | Working contact form with spam honeypot and instant Telegram notification |
-| **Dark mode** | Full light and dark themes |
-| **SEO** | Canonical URLs, Open Graph cards, JSON-LD Person/ProfilePage, sitemap, llms.txt |
+- ****Hero**** — Animated name, profile ID card with QR code, open-to-opportunities status
+- ****About**** — Finance and Banking background, interests and what he builds
+- ****Education**** — PSTU BBA journey and academic focus
+- ****Career**** — Finance Club PSTU leadership and experience timeline
+- ****Selected Projects**** — LinkedIn-style project timeline with live links and screenshots
+- ****Toolkit**** — Scrolling marquee of technology marks
+- ****Resume**** — One-tap PDF resume download
+- ****Contact**** — Working contact form with spam honeypot and instant Telegram notification
+- ****Dark mode**** — Full light and dark themes
+- ****SEO**** — Canonical URLs, Open Graph cards, JSON-LD Person/ProfilePage, sitemap, llms.txt
+
 
 ## How it works
 
@@ -65,14 +69,13 @@ clean, fast, animated site.
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Framework | React 19, TypeScript, Vite |
-| Styling | Tailwind CSS, Lightswind components |
-| Motion | Framer Motion, GSAP, Lenis smooth scrolling |
-| Icons | Lucide, Devicon technology marks |
-| Contact API | Vercel Node Function with Telegram delivery |
-| Hosting | Vercel |
+- **Framework** — React 19, TypeScript, Vite
+- **Styling** — Tailwind CSS, Lightswind components
+- **Motion** — Framer Motion, GSAP, Lenis smooth scrolling
+- **Icons** — Lucide, Devicon technology marks
+- **Contact API** — Vercel Node Function with Telegram delivery
+- **Hosting** — Vercel
+
 
 ## Run locally
 
