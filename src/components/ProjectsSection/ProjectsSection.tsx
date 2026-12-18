@@ -207,8 +207,8 @@ export const ProjectsSection = () => {
                   height={112}
                   loading="lazy"
                   decoding="async"
-                  className={`relative z-10 h-12 w-12 shrink-0 rounded-2xl border border-foreground/10 bg-white shadow-[0_4px_16px_rgba(0,0,0,0.12)] sm:h-14 sm:w-14 ${
-                    project.contain ? "object-contain p-1.5" : "object-cover"
+                  className={`relative z-10 h-12 w-12 shrink-0 rounded-2xl shadow-[0_4px_16px_rgba(0,0,0,0.12)] sm:h-14 sm:w-14 ${
+                    project.contain ? "bg-white object-contain p-1.5" : "object-cover"
                   }`}
                 />
                 <div className="min-w-0 flex-1">
