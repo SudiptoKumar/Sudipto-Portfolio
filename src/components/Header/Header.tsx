@@ -75,8 +75,8 @@ export default function Header() {
               className="cursor-pointer font-extrabold text-lg flex items-center gap-3 group select-none"
               aria-label="Go to home"
             >
-              <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-transparent border-2 border-white shadow-lg group-hover:scale-105 transition-transform duration-300 overflow-hidden">
-                <div className="w-full h-full bg-background rounded-[11px] overflow-hidden relative">
+              <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-transparent border border-foreground/10 shadow-lg group-hover:scale-105 transition-transform duration-300 overflow-hidden">
+                <div className="w-full h-full bg-background overflow-hidden relative">
                   <img src="/assets/sudipto-kumar-1x1.webp" alt="Sudipto Kumar" className="w-full h-full object-cover" loading="eager" decoding="async" onError={(event) => { event.currentTarget.style.display = "none"; const fallback = event.currentTarget.nextElementSibling; if (fallback) fallback.classList.remove("hidden"); }} />
                   <UserRound className="hidden absolute inset-0 m-auto w-5 h-5 text-primary" aria-hidden="true" />
                 </div>
