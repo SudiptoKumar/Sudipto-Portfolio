@@ -18,6 +18,32 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "RealContact",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Find real business and professional contacts by ZIP code — 4,053 categories, everything shown free with one-tap copy.",
+    chips: ["4,053 categories", "ZIP search", "One-tap copy"],
+    image: "/assets/projects/realcontact.png",
+    imageAlt: "RealContact logo",
+    href: "https://findrealcontact.vercel.app",
+  },
+  {
+    title: "Smartlink",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "2026 – Present",
+    description:
+      "Smart links that open the right app, plus a free URL shortener and a user-agent and IP checker.",
+    chips: ["Smart links", "URL shortener", "UA + IP checker"],
+    image: "/assets/projects/smartlink.png",
+    imageAlt: "Smartlink logo",
+    href: "https://youruseragent.vercel.app",
+  },
+  {
     title: "DummyContact",
     category: "Web Product",
     status: "Live",
@@ -148,7 +174,7 @@ const projects: Project[] = [
   },
 ];
 
-const VISIBLE_COUNT = 7;
+const VISIBLE_COUNT = 9;
 
 export const ProjectsSection = () => {
   const [expanded, setExpanded] = useState(false);
