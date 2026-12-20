@@ -33,7 +33,7 @@ const projects: Project[] = [
   {
     title: "Decks",
     category: "Android App",
-    status: "Released v1.0.5",
+    status: "Released v1.0.6",
     role: "Creator",
     period: "Dec 2026 – Present",
     description:
