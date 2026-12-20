@@ -14,7 +14,6 @@ type Project = {
   imageAlt: string;
   contain?: boolean;
   href: string;
-  screenshots?: { src: string; alt: string; caption: string; wide?: boolean }[];
 };
 
 const projects: Project[] = [
@@ -30,29 +29,6 @@ const projects: Project[] = [
     image: "/assets/projects/decks.png",
     imageAlt: "Decks logo",
     href: "https://github.com/SudiptoKumar/Decks/releases/latest",
-    screenshots: [
-      {
-        src: "/assets/projects/decks/decks-home-real.webp",
-        alt: "Decks home screen on Android with recently opened presentation",
-        caption: "Home",
-      },
-      {
-        src: "/assets/projects/decks/decks-viewer-real.webp",
-        alt: "Decks slide viewer showing Present and Export controls with slides 7 to 9 of 19",
-        caption: "Viewer",
-      },
-      {
-        src: "/assets/projects/decks/decks-settings.webp",
-        alt: "Decks settings with home-screen icon toggle, theme, About and developer section",
-        caption: "Settings",
-      },
-      {
-        src: "/assets/projects/decks/decks-present.webp",
-        alt: "Decks full-screen presentation mode in landscape",
-        caption: "Presentation mode",
-        wide: true,
-      },
-    ],
   },
   {
     title: "RealContact",
@@ -303,48 +279,6 @@ export const ProjectsSection = () => {
                   <ArrowUpRight size={16} />
                 </span>
               </a>
-              {project.screenshots && (
-                <div className="pb-6 pl-16 pr-2 sm:pl-[4.75rem]">
-                  <div className="grid grid-cols-3 gap-2 sm:gap-3">
-                    {project.screenshots
-                      .filter((shot) => !shot.wide)
-                      .map((shot) => (
-                        <figure key={shot.src} className="min-w-0">
-                          <img
-                            src={shot.src}
-                            alt={shot.alt}
-                            width={720}
-                            height={1539}
-                            loading="lazy"
-                            decoding="async"
-                            className="aspect-[720/1539] w-full rounded-xl border border-foreground/10 object-cover shadow-[0_8px_24px_rgba(0,0,0,0.16)]"
-                          />
-                          <figcaption className="mt-1.5 text-center text-[11px] font-semibold text-muted-foreground">
-                            {shot.caption}
-                          </figcaption>
-                        </figure>
-                      ))}
-                  </div>
-                  {project.screenshots
-                    .filter((shot) => shot.wide)
-                    .map((shot) => (
-                      <figure key={shot.src} className="mt-3">
-                        <img
-                          src={shot.src}
-                          alt={shot.alt}
-                          width={1280}
-                          height={592}
-                          loading="lazy"
-                          decoding="async"
-                          className="aspect-[1280/592] w-full rounded-xl border border-foreground/10 object-cover shadow-[0_8px_24px_rgba(0,0,0,0.16)]"
-                        />
-                        <figcaption className="mt-1.5 text-center text-[11px] font-semibold text-muted-foreground">
-                          {shot.caption}
-                        </figcaption>
-                      </figure>
-                    ))}
-                </div>
-              )}
             </motion.li>
           ))}
         </ol>
