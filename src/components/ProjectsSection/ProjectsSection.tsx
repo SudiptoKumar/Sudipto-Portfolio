@@ -20,7 +20,7 @@ const projects: Project[] = [
   {
     title: "PDF Viewer",
     category: "Android App",
-    status: "Released v1.0.5",
+    status: "Released v1.0.6",
     role: "Creator",
     period: "Dec 2026 – Present",
     description:
@@ -111,7 +111,7 @@ const projects: Project[] = [
   {
     title: "read.me",
     category: "Android App",
-    status: "Released v1.0.5",
+    status: "Released v1.0.6",
     role: "Creator",
     period: "Dec 2026",
     description:
