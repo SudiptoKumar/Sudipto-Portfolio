@@ -8,7 +8,7 @@ import { AuroraTextEffect } from "../lightswind/aurora-text-effect";
 import { DotPattern } from "../lightswind/dot-pattern";
 
 const TelegramIcon = ({ className }: { className?: string }) => (
-  <img src="/assets/telegram-app.png" alt="" width={20} height={20} className={className} loading="lazy" decoding="async" />
+  <img src="/assets/telegram-app.png" alt="" width={20} height={20} className={`${className ?? ""} dark:invert`} loading="lazy" decoding="async" />
 );
 
 const links = [
