@@ -1,11 +1,13 @@
 import { motion, AnimatePresence } from "framer-motion";
-import { Atom, Server, Code2, Database, Brain, Workflow, Users, BookOpenCheck, ChartNoAxesCombined } from "lucide-react";
+import { Atom, Server, Code2, Database, Brain, Workflow, Users, BookOpenCheck, ChartNoAxesCombined, Smartphone, Rocket } from "lucide-react";
 
 export default function ProfessionalProfile() {
   const technicalSkills = [
     { name: "Financial Analysis & Modeling", icon: ChartNoAxesCombined, color: "text-cyan-400" },
     { name: "Business Research & Quantitative Analysis", icon: BookOpenCheck, color: "text-emerald-400" },
     { name: "Programming & Web Development", icon: Code2, color: "text-blue-400" },
+    { name: "Android Development (Kotlin)", icon: Smartphone, color: "text-lime-400" },
+    { name: "Product Shipping & Release Management", icon: Rocket, color: "text-orange-400" },
     { name: "AI-Assisted Workflows & Automation", icon: Brain, color: "text-purple-400" },
     { name: "APIs, PostgreSQL & Data Workflows", icon: Database, color: "text-amber-400" },
   ];

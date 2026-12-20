@@ -7,7 +7,7 @@ const TelegramIcon = ({ className }: { className?: string }) => (
 );
 
 export const Footer = () => {
-  const morphingTexts = ["BBA Student", "Finance & Banking", "Tech Enthusiast", "Automation Builder", "Sudipto Kumar"];
+  const morphingTexts = ["BBA Student", "Finance & Banking", "Product Builder", "Automation Builder", "Sudipto Kumar"];
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
   const socialLinks = [
     { icon: Github, href: "https://github.com/SudiptoKumar", label: "GitHub" },
@@ -23,7 +23,7 @@ export const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-black/5 dark:border-white/10">
           <div className="flex items-center gap-3">
             <div className="relative w-10 h-10 rounded-xl bg-transparent border-2 border-white shadow-lg overflow-hidden"><div className="w-full h-full bg-background rounded-[11px] overflow-hidden relative"><img src="/assets/sudipto-kumar-1x1.webp" alt="Sudipto Kumar" className="w-full h-full object-cover" loading="lazy" decoding="async" onError={(event) => { event.currentTarget.style.display = "none"; const fallback = event.currentTarget.nextElementSibling; if (fallback) fallback.classList.remove("hidden"); }} /><UserRound className="hidden absolute inset-0 m-auto w-5 h-5 text-primary" aria-hidden="true" /></div></div>
-            <div className="flex flex-col text-left"><span className="font-extrabold tracking-tight text-foreground text-base leading-none">Sudipto Kumar</span><span className="text-[10px] font-bold text-muted-foreground tracking-widest uppercase mt-0.5">BBA Student · Tech Enthusiast</span></div>
+            <div className="flex flex-col text-left"><span className="font-extrabold tracking-tight text-foreground text-base leading-none">Sudipto Kumar</span><span className="text-[10px] font-bold text-muted-foreground tracking-widest uppercase mt-0.5">BBA Student · Product Builder</span></div>
           </div>
           <motion.button type="button" onClick={scrollToTop} whileHover={{ scale: 1.08, y: -2 }} whileTap={{ scale: 0.95 }} className="flex items-center gap-2 px-5 py-2.5 rounded-full glass-panel border border-black/5 dark:border-white/10 text-xs font-bold text-foreground hover:text-primary hover:border-primary/40 transition-all shadow-sm cursor-pointer"><span>Back to top</span><ArrowUp className="w-3.5 h-3.5" /></motion.button>
         </div>

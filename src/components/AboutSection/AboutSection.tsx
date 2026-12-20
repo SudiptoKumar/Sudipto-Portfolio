@@ -3,7 +3,7 @@ import { Bot, Megaphone, Rocket, TicketCheck } from "lucide-react";
 
 const stats = [
   { icon: <Bot className="w-6 h-6" />, value: "11", label: "Bots in Production" },
-  { icon: <Rocket className="w-6 h-6" />, value: "12+", label: "Projects Shipped" },
+  { icon: <Rocket className="w-6 h-6" />, value: "18+", label: "Projects Shipped" },
   { icon: <TicketCheck className="w-6 h-6" />, value: "4", label: "Workshops Automated" },
   { icon: <Megaphone className="w-6 h-6" />, value: "1", label: "Leadership Role" },
 ];
@@ -15,10 +15,10 @@ export const AboutSection = () => (
         <div>
           <p className="text-xs uppercase tracking-[0.25em] text-primary font-bold mb-3">About</p>
           <h2 className="text-[clamp(2.05rem,8.5vw,3rem)] md:text-5xl font-bold tracking-tight mb-4 leading-[1.05]">Finance background, <span className="text-gradient-primary">builder's mindset</span></h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">A BBA student specializing in Finance and Banking at Patuakhali Science and Technology University (PSTU). I combine quantitative financial analysis with hands-on software development across automation, full-stack web, and AI-assisted tooling projects. I enjoy turning business ideas into practical digital products, useful workflows, and systems that can be tested in real use.</p>
+          <p className="text-lg text-muted-foreground leading-relaxed">A BBA student specializing in Finance and Banking at Patuakhali Science and Technology University (PSTU). I combine quantitative financial analysis with hands-on software development across automation, full-stack web, native Android apps, and AI-assisted tooling — including AmarTool, a 1,095-tool browser toolkit, and four released Android apps. I enjoy turning business ideas into practical digital products, useful workflows, and systems that can be tested in real use.</p>
         </div>
         <div className="glass-panel rounded-2xl p-6 border border-foreground/10">
-          <p className="text-sm text-muted-foreground leading-relaxed"><span className="font-semibold text-foreground">Current direction:</span> building a strong foundation in finance and business while continuing hands-on work with web development, AI-assisted workflows, Telegram automation, business research, and digital product ideas. My interests include financial markets, corporate finance, equity research, business technology, automation, and AI.</p>
+          <p className="text-sm text-muted-foreground leading-relaxed"><span className="font-semibold text-foreground">Current direction:</span> building a strong foundation in finance and business while shipping real products: web tools, Android apps, Telegram automation, and AI-assisted workflows that people can use today. My interests include financial markets, corporate finance, equity research, business technology, automation, and AI.</p>
         </div>
       </div>
 

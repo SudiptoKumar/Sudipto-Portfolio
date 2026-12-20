@@ -124,7 +124,7 @@ const projects: Project[] = [
   {
     title: "Function Keyboard",
     category: "Android App",
-    status: "Released",
+    status: "Released v1.2.5",
     role: "Creator",
     period: "2026 – Present",
     description:
