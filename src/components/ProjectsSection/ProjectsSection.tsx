@@ -18,6 +18,19 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "PDF Viewer",
+    category: "Android App",
+    status: "Released v1.0.5",
+    role: "Creator",
+    period: "Dec 2026 – Present",
+    description:
+      "Fast, private PDF viewer for Android — continuous scroll or one page, full-screen Present mode, exact-word search and print. No permissions, no network, hidden after install; it only opens when you tap a PDF.",
+    chips: ["Present mode", "Exact-word search", "No permissions"],
+    image: "/assets/projects/pdf-viewer.png",
+    imageAlt: "PDF Viewer logo",
+    href: "https://github.com/SudiptoKumar/PDF-Viewer/releases/latest",
+  },
+  {
     title: "Decks",
     category: "Android App",
     status: "Released v1.0.5",
