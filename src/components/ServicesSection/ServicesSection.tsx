@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
-import { Bot, Code2, LineChart, Layers3 } from "lucide-react";
+import { Bot, Code2, LineChart, Layers3, Smartphone } from "lucide-react";
 import { MagicCard } from "../lightswind/magic-card";
 
 const services = [
   { icon: Code2, title: "Web & Digital Products", description: "Building responsive websites and practical web platforms with a strong focus on usability, clean structure, and maintainability." },
   { icon: LineChart, title: "Business & Finance", description: "Applying Finance and Banking knowledge to business research and analysis that supports real decisions." },
   { icon: Bot, title: "AI & Automation", description: "Experimenting with AI-assisted workflows, intelligent content processing, API integrations, and automation systems." },
+  { icon: Smartphone, title: "Android Apps", description: "Native Kotlin Android apps with signed releases — PDF Viewer, Decks, read.me, and Function Keyboard, built privacy-first." },
   { icon: Layers3, title: "Telegram News Systems", description: "Designing newsroom workflows, scoring pipelines, duplicate protection, image fallbacks, and scheduled Telegram publishing." },
 ];
 
@@ -17,7 +18,7 @@ export const ServicesSection = () => (
       <p className="text-muted-foreground max-w-2xl mx-auto text-lg">A practical combination of business education, web development, AI experimentation, digital products, and automation projects.</p>
     </motion.div>
 
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {services.map((service, i) => {
         const Icon = service.icon;
         return (
