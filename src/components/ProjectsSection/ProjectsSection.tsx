@@ -18,6 +18,19 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Android Testing Lab",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Test Android apps three ways: a cloud phone in your own GitHub Codespace streamed in the browser, Android in a desktop tab, or your real phone mirrored locally. Install an APK, touch the screen, take screenshots.",
+    chips: ["Cloud Android phone", "APK install", "Codespace scope only"],
+    image: "/assets/projects/android-testing-lab.png",
+    imageAlt: "Android Testing Lab logo",
+    href: "https://apptestlab.vercel.app",
+  },
+  {
     title: "PDF Viewer",
     category: "Android App",
     status: "Released v1.0.6",
