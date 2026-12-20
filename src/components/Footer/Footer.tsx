@@ -3,7 +3,7 @@ import { Github, Linkedin, Mail, ArrowUp, UserRound } from "lucide-react";
 import { MorphingText } from "../lightswind/morphing-text";
 
 const TelegramIcon = ({ className }: { className?: string }) => (
-  <img src="/assets/telegram-app.png" alt="" width={16} height={16} className={className} loading="lazy" decoding="async" />
+  <img src="/assets/telegram-app.png" alt="" width={16} height={16} className={`${className ?? ""} dark:invert`} loading="lazy" decoding="async" />
 );
 
 export const Footer = () => {
