@@ -111,7 +111,7 @@ const projects: Project[] = [
   {
     title: "read.me",
     category: "Android App",
-    status: "Released v1.0.6",
+    status: "Released v1.0.5",
     role: "Creator",
     period: "Dec 2026",
     description:
