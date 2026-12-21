@@ -18,6 +18,19 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "NearDrop",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Send files directly from one device to another in the browser — scan the QR, both devices appear in the circle with beautiful names, tap and send. Files travel peer to peer over WebRTC, never uploaded to a server.",
+    chips: ["QR scanner", "Peer to peer", "No upload"],
+    image: "/assets/projects/neardrop.png",
+    imageAlt: "NearDrop logo",
+    href: "https://ineardrop.vercel.app",
+  },
+  {
     title: "Android Testing Lab",
     category: "Web Product",
     status: "Live",
