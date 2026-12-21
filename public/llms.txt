@@ -20,7 +20,7 @@ Canonical site: https://sudiptokumar.vercel.app/ (single-page portfolio).
 - [Campus Duty](https://campusduty.vercel.app/): student productivity web app (TypeScript)
 - [LetterShare](https://shareletter.vercel.app/): full-stack Next.js social platform (Firebase)
 - [DocFlow](https://github.com/SudiptoKumar/DocFlow): native Android Markdown editor (Kotlin)
-- [StudyMart BD](https://studymartbd.vercel.app/): single-owner digital product e-shop (Next.js)
+- [StudyMart BD](https://studymartbd.vercel.app/): single-owner digital product e-shop (TanStack Start, Neon)
 - [Newsroom Automation](https://t.me/NewsroomHQ): 14-bot Python news network on GitHub Actions
 - [WORKSHOP Automation](https://github.com/SudiptoKumar/WORKSHOP-): workshop management system (Apps Script)
 - [Class Announcement](https://finanacecr.netlify.app): class announcement web app
