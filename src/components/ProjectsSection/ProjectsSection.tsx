@@ -129,7 +129,7 @@ const projects: Project[] = [
     period: "2026 – Present",
     description:
       "Free everyday toolkit that runs entirely in the browser — files are processed on the device, never uploaded.",
-    chips: ["1,095 tools", "22 languages", "Bangla included"],
+    chips: ["1,102 tools", "22 languages", "Bangla included"],
     image: "/assets/projects/amartool.png",
     imageAlt: "AmarTool logo",
     href: "https://amartool.vercel.app",
