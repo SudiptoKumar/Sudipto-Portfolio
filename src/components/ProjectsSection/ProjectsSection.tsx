@@ -37,7 +37,7 @@ const projects: Project[] = [
     role: "Creator & Lead Developer",
     period: "Dec 2026 – Present",
     description:
-      "Test Android apps three ways: a cloud phone in your own GitHub Codespace streamed in the browser, Android in a desktop tab, or your real phone mirrored locally. Install an APK, touch the screen, take screenshots.",
+      "Test Android apps four ways: a cloud phone in your own GitHub Codespace streamed in the browser, Android in a desktop tab, your real phone mirrored locally, or 20 AI testers that explore your app and report bugs with screenshots. Install an APK, touch the screen, take screenshots.",
     chips: ["Cloud Android phone", "APK install", "Codespace scope only"],
     image: "/assets/projects/android-testing-lab.png",
     imageAlt: "Android Testing Lab logo",
