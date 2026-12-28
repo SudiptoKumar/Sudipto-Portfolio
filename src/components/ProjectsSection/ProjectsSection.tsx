@@ -201,6 +201,19 @@ const projects: Project[] = [
     href: "https://campusduty.vercel.app/",
   },
   {
+    title: "CR Desk",
+    category: "Web + Android App",
+    status: "Released v1.0.10",
+    role: "Creator",
+    period: "Dec 2026 – Present",
+    description:
+      "Class routine announcement maker for Finance and Banking — pick the date, adjust teachers, cancel or extend classes, then copy or share the ready announcement straight to WhatsApp. Website and Android app always show the same timetable.",
+    chips: ["WhatsApp share", "Offline Android app", "One-file timetable"],
+    image: "/assets/projects/cr-desk.png",
+    imageAlt: "CR Desk logo",
+    href: "https://crdesk.netlify.app/",
+  },
+  {
     title: "LetterShare",
     category: "Web Platform",
     status: "Live",
