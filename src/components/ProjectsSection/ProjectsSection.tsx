@@ -39,7 +39,7 @@ const projects: Project[] = [
     description:
       "Test Android apps four ways: a cloud phone in your own GitHub Codespace streamed in the browser, Android in a desktop tab, your real phone mirrored locally, or 20 AI testers that explore your app and report bugs with screenshots. Install an APK, touch the screen, take screenshots.",
     chips: ["Cloud Android phone", "APK install", "Codespace scope only"],
-    image: "/assets/projects/android-testing-lab.png",
+    image: "/assets/projects/android-testing-lab-goggles-v2.png",
     imageAlt: "Android Testing Lab logo",
     href: "https://apptestlab.vercel.app",
   },
