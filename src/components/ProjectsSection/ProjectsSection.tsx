@@ -44,6 +44,19 @@ const projects: Project[] = [
     href: "https://github.com/SudiptoKumar/Reader",
   },
   {
+    title: "LetterShare",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Bengali letter platform - write and share beautiful letters with old stamp designs, Alpana borders and wax seals, in Bangla and English.",
+    chips: ["50 stamp designs", "Bangla letters", "Firebase login"],
+    image: "/assets/projects/lettershare.png",
+    imageAlt: "LetterShare logo",
+    href: "https://shareletter.vercel.app/",
+  },
+  {
     title: "NearDrop",
     category: "Web Product",
     status: "Live",
@@ -238,18 +251,6 @@ const projects: Project[] = [
     image: "/assets/projects/cr-desk.png",
     imageAlt: "CR Desk logo",
     href: "https://crdesk.netlify.app/",
-  },
-  {
-    title: "LetterShare",
-    category: "Web Platform",
-    status: "Live",
-    role: "Builder",
-    period: "2025",
-    description: "Full-stack Next.js social platform backed by Firebase.",
-    chips: ["Next.js", "Firebase"],
-    image: "/assets/project-2.webp",
-    imageAlt: "LetterShare preview",
-    href: "https://shareletter.vercel.app/",
   },
   {
     title: "StudyMart BD",
