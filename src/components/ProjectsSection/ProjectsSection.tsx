@@ -26,7 +26,7 @@ const projects: Project[] = [
     description:
       "Creator support platform for Bangladesh - fans send featured-message support by mobile banking, creators sell digital products, locked posts and memberships from one page.",
     chips: ["Creator support", "Mobile banking", "Digital shop"],
-    image: "/assets/projects/tipdao.png",
+    image: "/assets/projects/tipdao-white.png",
     imageAlt: "Tipdao logo",
     href: "https://github.com/SudiptoKumar/TipDao",
   },
