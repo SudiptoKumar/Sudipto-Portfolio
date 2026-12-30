@@ -67,7 +67,7 @@ const projects: Project[] = [
     chips: ["Anonymous mailbox", "50 stamp designs", "Writing replay"],
     image: "/assets/projects/letter-share-red-stamp-v2.png",
     imageAlt: "Letter Share logo",
-    href: "https://shareletter.vercel.app/",
+    href: "https://lettershare.vercel.app/",
   },
   {
     title: "NearDrop",
