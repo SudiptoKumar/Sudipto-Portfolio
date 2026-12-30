@@ -18,6 +18,19 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Tipdao",
+    category: "Web Product",
+    status: "Beta",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "Creator support platform for Bangladesh - fans send featured-message support by mobile banking, creators sell digital products, locked posts and memberships from one page.",
+    chips: ["Creator support", "Mobile banking", "Digital shop"],
+    image: "/assets/projects/tipdao.png",
+    imageAlt: "Tipdao logo",
+    href: "https://github.com/SudiptoKumar/TipDao",
+  },
+  {
     title: "Study Buddy",
     category: "Web Product",
     status: "Live",
