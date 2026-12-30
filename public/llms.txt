@@ -18,7 +18,7 @@ Canonical site: https://sudiptokumar.vercel.app/ (single-page portfolio).
 
 ## Projects
 - [Campus Duty](https://campusduty.vercel.app/): student productivity web app (TypeScript)
-- [Letter Share](https://lettershare.vercel.app/): Bengali letter platform with anonymous mailbox, public letter feed, 50 old stamp designs and writing replay (Next.js, Firebase login, Neon)
+- [Letter Share](https://lettershare.vercel.app/): oldest project, started in 2024 and revived in December 2026; Bengali letter platform with anonymous mailbox, public letter feed, 50 old stamp designs and writing replay (Next.js, Firebase login, Neon)
 - [DocFlow](https://github.com/SudiptoKumar/DocFlow): native Android Markdown editor (Kotlin)
 - [StudyMart BD](https://studymartbd.vercel.app/): single-owner digital product e-shop (TanStack Start, Neon)
 - [Newsroom Automation](https://t.me/NewsroomHQ): 14-bot Python news network on GitHub Actions

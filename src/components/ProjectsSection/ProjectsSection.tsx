@@ -61,9 +61,9 @@ const projects: Project[] = [
     category: "Web Product",
     status: "Live",
     role: "Creator & Lead Developer",
-    period: "Dec 2026 – Present",
+    period: "2024 – Present · Revived Dec 2026",
     description:
-      "Bengali letter platform - anonymous mailbox and public letter feed with 50 old stamp designs, Alpana borders, wax seals and writing replay, in Bangla and English.",
+      "My oldest project, started in 2024 and revived in December 2026. Bengali letter platform - anonymous mailbox and public letter feed with 50 old stamp designs, Alpana borders, wax seals and writing replay, in Bangla and English.",
     chips: ["Anonymous mailbox", "50 stamp designs", "Writing replay"],
     image: "/assets/projects/letter-share-red-stamp-v2.png",
     imageAlt: "Letter Share logo",
