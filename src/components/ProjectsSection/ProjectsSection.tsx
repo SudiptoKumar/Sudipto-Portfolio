@@ -18,6 +18,32 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Study Buddy",
+    category: "Web Product",
+    status: "Live",
+    role: "Creator & Lead Developer",
+    period: "Dec 2026 – Present",
+    description:
+      "AI study app for BBA and MBA students - class, practice and memory modes over your own course files, with simple explanations, voice notes and answers cited from your Drive documents.",
+    chips: ["6 courses", "Drive by default", "Voice notes"],
+    image: "/assets/projects/study-buddy.png",
+    imageAlt: "Study Buddy logo",
+    href: "https://studybuddybba.vercel.app",
+  },
+  {
+    title: "Reader",
+    category: "Android App",
+    status: "Beta",
+    role: "Creator",
+    period: "Dec 2026 – Present",
+    description:
+      "One offline Android app for every file - PDF, Word, Excel, PowerPoint, EPUB, Markdown, code and media, with full-screen Present mode and a built-in editor. No upload, files stay on your phone.",
+    chips: ["All file formats", "Present mode", "Fully offline"],
+    image: "/assets/projects/reader.png",
+    imageAlt: "Reader logo",
+    href: "https://github.com/SudiptoKumar/Reader",
+  },
+  {
     title: "NearDrop",
     category: "Web Product",
     status: "Live",
@@ -137,7 +163,7 @@ const projects: Project[] = [
   {
     title: "read.me",
     category: "Android App",
-    status: "Released v1.0.5",
+    status: "Released v1.0.8",
     role: "Creator",
     period: "Dec 2026",
     description:
