@@ -57,16 +57,16 @@ const projects: Project[] = [
     href: "https://github.com/SudiptoKumar/Reader",
   },
   {
-    title: "LetterShare",
+    title: "Letter Share",
     category: "Web Product",
     status: "Live",
     role: "Creator & Lead Developer",
     period: "Dec 2026 – Present",
     description:
-      "Bengali letter platform - write and share beautiful letters with old stamp designs, Alpana borders and wax seals, in Bangla and English.",
-    chips: ["50 stamp designs", "Bangla letters", "Firebase login"],
-    image: "/assets/projects/lettershare.png",
-    imageAlt: "LetterShare logo",
+      "Bengali letter platform - anonymous mailbox and public letter feed with 50 old stamp designs, Alpana borders, wax seals and writing replay, in Bangla and English.",
+    chips: ["Anonymous mailbox", "50 stamp designs", "Writing replay"],
+    image: "/assets/projects/letter-share-red-stamp-v2.png",
+    imageAlt: "Letter Share logo",
     href: "https://shareletter.vercel.app/",
   },
   {
